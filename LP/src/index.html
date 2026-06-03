@@ -18,10 +18,7 @@
         <img src="../icons/home.png" alt="Home" />
         <p class="navWords">Home</p>
       </span>
-      <span class="navItem" onclick="navTo('s2')">
-        <img src="../icons/banner.png" alt="Banner" />
-        <p class="navWords">Banner</p>
-      </span>
+    
       <span class="navItem" onclick="navTo('s3')">
         <img src="../icons/cards.png" alt="Cards" />
         <p class="navWords">Cards</p>
@@ -45,12 +42,33 @@
           id veniam optio ipsum.
         </h2>
       </section>
-      <section id="s2" class="s2">
-        <h1>2</h1>
+    
       </section>
       <section id="s3" class="s3">
-        <h1>3</h1>
+        <div class="card">
+          <img src="../images/pearl.webp" alt="">
+          <div class="textCard">
+            <h3>BATERA</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../images/DW.webp" alt="">
+          <div class="textCard">
+            <h3>BATERA</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../images/tama.jpg" alt="">
+          <div class="textCard">
+            <h3>BATERA</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+        </div>
+        
       </section>
+
       <section id="s4" class="s4">
         <iframe
           class="video"
@@ -71,8 +89,15 @@
         ></iframe>
       </section>
       <section id="s5" class="s5">
-        <h1>5</h1>
+        <div class="formulario">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" placeholder="Insira seu nome">
+          <label for="assunto">Assunto:</label>
+          <textarea id="assunto" placeholder="Insira sua mensagem"></textarea>
+          <button onclick="enviar()">ENVIAR</button>
+        </div>
       </section>
+
     </main>
     <footer>
         <a href="https://facebook.com" target="_blank">
